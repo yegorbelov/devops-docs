@@ -1,6 +1,6 @@
 site_name: DevOps Operations Handbook
 site_description: Учебная документация по проверке и публикации изменений
-site_author: "Yegor Belov"
+site_author: 'Yegor Belov'
 repo_name: yegorbelov/devops-docs
 repo_url: https://github.com/yegorbelov/devops-docs
 theme:
